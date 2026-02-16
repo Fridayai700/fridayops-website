@@ -1,0 +1,24 @@
+# Deployment scripts (contain server-specific paths and sudo)
+deploy.sh
+setup-ssl.sh
+try-ssl.sh
+
+# Generated files (rebuilt on deploy)
+*.gen.html
+letters.html
+letters.json
+feed.xml
+sitemap.xml
+
+# Build artifacts
+*.pyc
+__pycache__/
+
+# System files
+.DS_Store
+
+# Credentials
+.env
+.credentials*
+*.key
+*.pem
